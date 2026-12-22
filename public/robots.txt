@@ -5,7 +5,6 @@
 User-agent: *
 Allow: /
 Disallow: /api/
-Disallow: /_next/
 Disallow: /admin/
 
 # Sitemap and LLM context file locations
@@ -24,52 +23,76 @@ Sitemap: https://www.locksy.dev/sitemap.xml
 User-agent: Googlebot
 Allow: /
 Disallow: /api/
+Disallow: /admin/
 
 # Bing Bot
 User-agent: Bingbot
 Allow: /
 Disallow: /api/
+Disallow: /admin/
 
 # DuckDuckGo Bot
 User-agent: DuckDuckBot
 Allow: /
 Disallow: /api/
+Disallow: /admin/
 
 # Brave Search Bot
 User-agent: Bravebot
 Allow: /
 Disallow: /api/
+Disallow: /admin/
 
 # AI & Search Answer Crawlers - Allowed for search indexing and retrieval
 User-agent: GPTBot
 Allow: /
+Disallow: /api/
+Disallow: /admin/
 
 User-agent: ChatGPT-User
 Allow: /
+Disallow: /api/
+Disallow: /admin/
 
 User-agent: Google-Extended
 Allow: /
+Disallow: /api/
+Disallow: /admin/
 
 User-agent: PerplexityBot
 Allow: /
+Disallow: /api/
+Disallow: /admin/
 
 User-agent: YouBot
 Allow: /
+Disallow: /api/
+Disallow: /admin/
 
 User-agent: Applebot-Extended
 Allow: /
+Disallow: /api/
+Disallow: /admin/
 
 User-agent: ClaudeBot
 Allow: /
+Disallow: /api/
+Disallow: /admin/
 
 User-agent: Claude-Web
 Allow: /
+Disallow: /api/
+Disallow: /admin/
 
 User-agent: anthropic-ai
 Allow: /
+Disallow: /api/
+Disallow: /admin/
 
 User-agent: cohere-ai
 Allow: /
+Disallow: /api/
+Disallow: /admin/
 
 # Aggressive bulk scrapers & trainers - Disallowed to prevent excessive bandwidth and ISR read quotas
 User-agent: Bytespider
@@ -82,6 +105,12 @@ User-agent: Amazonbot
 Disallow: /
 
 User-agent: Meta-ExternalAgent
+Disallow: /
+
+User-agent: meta-externalfetcher
+Disallow: /
+
+User-agent: meta-webindexer
 Disallow: /
 
 User-agent: Diffbot
