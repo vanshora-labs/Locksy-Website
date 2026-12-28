@@ -76,7 +76,6 @@ Segments: `all`, `new`, `older`, `never-emailed` (`--days 14` changes the "new" 
 
 **Built-in emails** are files in `emails/campaigns/`; add new ones to `index.mjs`.
 
-Check feature claims against the released extension (`D:\Locksy Extension`, `main` branch: `README.md`, `docs/CHANGELOG.md`). Don't announce anything that's only on an unreleased branch; `teams-business` stays a draft until 3.8.0 ships.
 
 ## Unsubscribes
 
