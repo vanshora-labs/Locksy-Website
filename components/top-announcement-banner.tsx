@@ -1,7 +1,7 @@
 "use client"
 
 import Link from "next/link"
-import { ArrowRight, Gift, Tag, X } from "lucide-react"
+import { ArrowRight, Gift, Sparkles, X } from "lucide-react"
 import { OFFERS, validOffer } from "@/lib/offers"
 import { PRO_CHECKOUT_URL } from "@/lib/pro"
 import { christmasSeasonLabel } from "@/lib/seasonal"
@@ -54,8 +54,7 @@ export function TopAnnouncementBanner() {
               rel="noopener noreferrer"
               className="group flex min-w-0 flex-1 items-center justify-center gap-1.5 whitespace-nowrap text-xs sm:flex-initial sm:gap-2 sm:text-[13px]"
             >
-              <Gift className="promo-xmas hidden h-3.5 w-3.5 shrink-0 text-[#c81d38] dark:text-[#ff6b7f] min-[400px]:inline-block" aria-hidden="true" />
-              <Tag className="promo-no-xmas hidden h-3.5 w-3.5 shrink-0 text-highlight min-[400px]:inline-block" aria-hidden="true" />
+              <Sparkles className="hidden h-3.5 w-3.5 shrink-0 text-highlight min-[400px]:inline-block" aria-hidden="true" />
               <span className="promo-bar-badge inline-flex shrink-0 items-center rounded-full px-2 py-0.5 text-[11px] font-medium">
                 {OFFER.badge}
               </span>
@@ -64,8 +63,8 @@ export function TopAnnouncementBanner() {
                 <span className="hidden sm:inline"> Pro ({OFFER.price} lifetime) with code</span>
                 <span className="sm:hidden"> ·</span>{" "}
                 <strong className="font-mono font-semibold text-foreground">{OFFER.code}</strong>
-                <span className="promo-xmas hidden lg:inline text-muted-foreground">
-                  {" "}· includes the Christmas theme
+                <span className="hidden lg:inline text-muted-foreground">
+                  {" "}· includes all pro features
                 </span>
               </span>
               <span className="promo-bar-cta inline-flex shrink-0 items-center gap-0.5 font-medium underline-offset-4 group-hover:underline sm:gap-1">

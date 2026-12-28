@@ -30,7 +30,7 @@ export function OfferBanner() {
         <Tag className="h-4 w-4 flex-shrink-0 text-highlight" aria-hidden="true" />
         <a href={PRO_CHECKOUT_URL} target="_blank" rel="noopener noreferrer" className="ml-1.5 min-w-0 text-left hover:underline underline-offset-4">
           {OFFER.badge}: {OFFER.percentOff}% off with code <strong className="font-semibold">{OFFER.code}</strong>
-          <span className="promo-xmas hidden sm:inline"> · includes the new Christmas theme</span>
+          <span className="hidden sm:inline"> · includes all 7 themes</span>
         </a>
         <button
           type="button"

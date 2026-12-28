@@ -231,7 +231,7 @@
     display: none !important;
   }
 
-  /* Site-wide top announcement bar (default brand blue; festive crimson during Christmas). */
+  /* Site-wide top announcement bar (default brand blue; crimson only for the fallback Christmas theme bar). */
   .promo-top-bar-offer {
     background-color: color-mix(in srgb, var(--background) 92%, var(--highlight) 8%);
     border-bottom: 1px solid color-mix(in srgb, var(--highlight) 25%, var(--border));
@@ -245,31 +245,15 @@
     color: var(--highlight);
   }
 
-  html[data-xmas] .promo-top-bar-offer,
   .promo-top-bar-xmas {
     background-color: color-mix(in srgb, var(--background) 93%, #b3122b 7%);
     border-bottom: 1px solid color-mix(in srgb, #b3122b 20%, var(--border));
     box-shadow: 0 1px 2px -1px rgba(179, 18, 43, 0.1);
   }
-  html.dark[data-xmas] .promo-top-bar-offer,
   html.dark .promo-top-bar-xmas {
     background-color: color-mix(in srgb, var(--background) 93%, #ff8596 7%);
     border-bottom: 1px solid color-mix(in srgb, #ff8596 20%, var(--border));
     box-shadow: 0 1px 2px -1px rgba(255, 133, 150, 0.1);
-  }
-  html[data-xmas] .promo-top-bar-offer .promo-bar-badge {
-    background-color: rgba(179, 18, 43, 0.15);
-    color: #b3122b;
-  }
-  html.dark[data-xmas] .promo-top-bar-offer .promo-bar-badge {
-    background-color: rgba(255, 133, 150, 0.18);
-    color: #ff8596;
-  }
-  html[data-xmas] .promo-top-bar-offer .promo-bar-cta {
-    color: #b3122b;
-  }
-  html.dark[data-xmas] .promo-top-bar-offer .promo-bar-cta {
-    color: #ff8596;
   }
 
   /* Dot separators between the visible "Also for" text links. */
