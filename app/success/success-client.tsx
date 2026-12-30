@@ -399,6 +399,7 @@ export default function SuccessClient() {
                                 <Mail className="h-4 w-4" aria-hidden="true" />
                                 <span>Email Founder Support</span>
                             </a>
+                            <Link href="/teams" className="btn-secondary">Open Teams console</Link>
                             <Link href="/guide" className="btn-secondary">
                                 <span>Open Full User Guide</span>
                                 <ArrowRight className="h-4 w-4" aria-hidden="true" />

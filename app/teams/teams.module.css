@@ -1,0 +1,275 @@
+.root {
+  min-height: 100vh;
+  background: #f6f8fa;
+  color: #172739;
+  font:
+    15px/1.55 var(--font-inter),
+    system-ui,
+    sans-serif;
+  --blue: #1855bc;
+  --line: #dce3eb;
+  color-scheme: light;
+}
+.top,
+.brand,
+.root header,
+.row,
+.root button,
+.row strong {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.top,
+.root header,
+.row {
+  justify-content: space-between;
+}
+.top {
+  background: white;
+  border-bottom: 1px solid var(--line);
+  padding: 14px max(5vw, 24px);
+}
+.root a {
+  color: var(--blue);
+  font-weight: 600;
+}
+.root .brand {
+  color: #172739;
+  font-size: 20px;
+  letter-spacing: -0.6px;
+}
+.brand svg {
+  color: var(--blue);
+}
+.brand span {
+  color: #5c7189;
+  font-size: 16px;
+  font-weight: 450;
+  border-left: 1px solid var(--line);
+  padding-left: 12px;
+}
+.root h1 {
+  font-size: clamp(25px, 3vw, 32px);
+  font-weight: 650;
+  letter-spacing: -1px;
+}
+.root h2 {
+  font-size: 19px;
+  font-weight: 650;
+  letter-spacing: -0.35px;
+}
+.root h3,
+.root strong {
+  font-weight: 600;
+}
+.root p,
+.root ol {
+  color: #52647a;
+  margin: 8px 0 18px;
+}
+.root ol {
+  padding-left: 22px;
+  list-style: decimal;
+}
+.root li {
+  padding: 4px;
+}
+.shell {
+  display: grid;
+  grid-template-columns: 225px minmax(0, 1fr);
+  gap: 56px;
+  max-width: 1160px;
+  margin: auto;
+  padding: 44px 32px;
+}
+.root aside {
+  overflow-wrap: anywhere;
+}
+.root aside > strong {
+  display: block;
+  padding: 12px 14px;
+}
+.root nav {
+  display: grid;
+  gap: 5px;
+}
+.root button {
+  background: var(--blue);
+  color: white;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-weight: 550;
+  font-size: 14px;
+  cursor: pointer;
+  justify-content: center;
+}
+.root button:hover {
+  filter: brightness(0.93);
+}
+.root button:disabled {
+  opacity: 0.62;
+  cursor: wait;
+}
+.root button svg,
+.row svg {
+  width: 17px;
+  height: 17px;
+}
+.root .quiet,
+.root nav button {
+  background: white;
+  color: #384b61;
+  border: 1px solid var(--line);
+}
+.root nav button {
+  background: transparent;
+  justify-content: flex-start;
+  border-color: transparent;
+}
+.root nav button[aria-current],
+.root nav button:hover {
+  color: #124ead;
+  background: #e3edff;
+}
+.content {
+  min-width: 0;
+}
+.login,
+.root section {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: clamp(20px, 3vw, 32px);
+  margin-top: 20px;
+  box-shadow: 0 2px 4px #17273904;
+}
+.login {
+  max-width: 450px;
+  margin: 10vh auto;
+  display: grid;
+  gap: 14px;
+}
+.login > svg {
+  color: var(--blue);
+}
+.login p {
+  margin: 0;
+}
+.login a {
+  text-align: center;
+  font-size: 14px;
+}
+.root label {
+  display: block;
+  margin: 18px 0 10px;
+  font-size: 14px;
+  font-weight: 550;
+}
+.root input:not([type="checkbox"]),
+.root select,
+.root textarea {
+  display: block;
+  padding: 12px;
+  width: 100%;
+  margin-top: 6px;
+  border-radius: 7px;
+  background: white;
+  border: 1px solid #bcc9d9;
+  font-size: 16px;
+  font-weight: 400;
+}
+.root input[type="checkbox"] {
+  margin-right: 10px;
+  accent-color: var(--blue);
+}
+.root form button {
+  margin-top: 18px;
+}
+.root progress {
+  display: block;
+  width: 100%;
+  height: 10px;
+  accent-color: var(--blue);
+  margin-bottom: 14px;
+}
+.root [role="alert"] {
+  color: #ac2828;
+  background: #fff0ee;
+  padding: 12px;
+  border-radius: 7px;
+}
+.steps,
+.group {
+  border-top: 1px solid var(--line);
+  padding-top: 20px;
+  margin-top: 20px;
+  overflow-wrap: anywhere;
+}
+.row {
+  color: #586b80;
+  font-size: 14px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+.row strong {
+  color: #935804;
+}
+.row [data-status="Current"] {
+  color: #08744c;
+}
+.row [data-status="Failed"] {
+  color: #b82a29;
+}
+@media (max-width: 760px) {
+  .shell {
+    display: block;
+    padding: 16px;
+  }
+  .login {
+    margin: 36px 16px;
+  }
+  .root nav {
+    display: flex;
+    overflow: auto;
+    margin-bottom: 24px;
+  }
+  .root nav button {
+    padding: 9px;
+  }
+  .root nav svg {
+    display: none;
+  }
+}
+
+.root progress {
+  appearance: none;
+  border: 0;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #e5ebf3;
+}
+.root progress::-webkit-progress-bar {
+  background: #e5ebf3;
+}
+.root progress::-webkit-progress-value {
+  background: var(--blue);
+  border-radius: 8px;
+}
+.root progress::-moz-progress-bar {
+  background: var(--blue);
+}
+@media (min-width: 960px) {
+  .summary,
+  .fields {
+    display: grid;
+    gap: 18px;
+    grid-template-columns: 1fr 1fr;
+  }
+  .fields {
+    grid-template-columns: 2fr 1fr;
+  }
+  .fields label {
+    margin-top: 0;
+  }
+}

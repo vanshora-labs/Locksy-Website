@@ -103,8 +103,8 @@ export interface TeamComparisonCell {
  */
 export const TEAM_COMPARISON: Record<"team" | "business" | "enterprise", TeamComparisonCell>[] = [
     {
-        team: { text: "1 key activates up to 15 devices", type: "full" },
-        business: { text: "1 key activates up to 50 devices", type: "full" },
+        team: { text: "1 key activates up to 15 browser installations", type: "full" },
+        business: { text: "1 key activates up to 50 browser installations", type: "full" },
         enterprise: { text: "Custom cap: 50, 100, 500+ devices", type: "full" },
     },
     {
@@ -118,8 +118,8 @@ export const TEAM_COMPARISON: Record<"team" | "business" | "enterprise", TeamCom
         enterprise: { text: "Dedicated setup call & developer support", type: "full" },
     },
     {
-        team: { text: "Managed Policy (Intune / Workspace / GPO)", type: "none" },
-        business: { text: "Early access to Managed Policy", type: "full" },
+        team: { text: "Central policy for Chrome and Edge on Windows", type: "full" },
+        business: { text: "Central policy for Chrome and Edge on Windows", type: "full" },
         enterprise: { text: "Priority Managed Policy beta access", type: "full" },
     },
     {
@@ -168,7 +168,7 @@ export const TEAM_PLANS: TeamPlanSpec[] = [
         priceAmount: TEAM_PRICE_AMOUNT,
         billingLabel: "one-time",
         deviceLimit: TEAM_DEVICE_LIMIT,
-        deviceLabel: "Up to 15 devices",
+        deviceLabel: "15 browser seats",
         targetAudience: "Small teams (6–15 PCs)",
         description: "One key for a small clinic, school lab, agency or office. Saves vs. 3× Pro.",
         ctaLabel: "Get Locksy Team",
@@ -176,7 +176,8 @@ export const TEAM_PLANS: TeamPlanSpec[] = [
         isExternalCheckout: true,
         highlighted: true,
         features: [
-            "1 license key activates up to 15 devices",
+            "1 license key activates up to 15 browser installations",
+            "Central policy for Chrome and Edge on Windows",
             "Every Locksy Pro feature unlocked on all seats",
             "Built-in Device Manager (view & release seats)",
             "Same Chrome, Edge & Firefox extension",
@@ -192,19 +193,19 @@ export const TEAM_PLANS: TeamPlanSpec[] = [
         priceAmount: BUSINESS_PRICE_AMOUNT,
         billingLabel: "one-time",
         deviceLimit: BUSINESS_DEVICE_LIMIT,
-        deviceLabel: "Up to 50 devices",
+        deviceLabel: "50 browser seats",
         targetAudience: "Growing orgs (16–50 PCs)",
         description: "Roll out local-first tab locking across departments for $0.60 per device.",
         ctaLabel: "Get Locksy Business",
         ctaHref: BUSINESS_CHECKOUT_URL,
         isExternalCheckout: true,
         features: [
-            "1 license key activates up to 50 devices",
+            "1 license key activates up to 50 browser installations",
             "Every Locksy Pro feature unlocked on all seats",
             "Built-in Device Manager for fast seat reassignment",
             "Invoice / receipt documentation via Polar or email",
             "Priority email onboarding & deployment support",
-            "Early access to Managed Policy (Intune / Workspace / GPO)",
+            "Central policy for Chrome and Edge on Windows",
         ],
     },
     {

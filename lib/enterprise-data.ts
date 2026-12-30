@@ -7,12 +7,12 @@ export const ENTERPRISE_FAQ = [
   {
     question: "Are passwords or locked domains synced across devices today?",
     answer:
-      "Not yet—and we prefer to be completely transparent upfront. From v3.8.0, one license key covers all 15–50+ devices while passwords, domain locks, and timers remain stored locally per browser profile. Encrypted .locksy team config export/import and Managed Policies (Google Workspace, Microsoft Intune, GPO) are planned for our Phase 2 roadmap.",
+      "On managed Windows computers, the Teams console can publish site locks and a shared password policy to Chrome and Edge. Each enrolled browser reports when it applies the policy. Personal settings remain local.",
   },
   {
     question: "If one employee unlocks a tab, does it unlock tabs on other employees' computers?",
     answer:
-      "No. Even when teams share a license key or (in Phase 2) deploy a shared policy, unlock sessions are always isolated per device. Unlocking one workstation never unlocks another employee's browser.",
+      "No. Even when teams share a license key or deploy a shared policy, unlock sessions are always isolated per device. Unlocking one workstation never unlocks another employee's browser.",
   },
   {
     question: "Do we need to install a separate Enterprise version of the extension?",

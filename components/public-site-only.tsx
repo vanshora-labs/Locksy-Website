@@ -9,6 +9,6 @@ import { usePathname } from "next/navigation"
  */
 export default function PublicSiteOnly({ children }: { children: ReactNode }) {
   const pathname = usePathname() || ""
-  if (pathname === "/admin" || pathname.startsWith("/admin/")) return null
+  if (pathname === "/teams" || pathname === "/admin" || pathname.startsWith("/admin/")) return null
   return <>{children}</>
 }

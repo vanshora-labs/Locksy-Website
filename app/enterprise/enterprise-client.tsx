@@ -55,7 +55,7 @@ const IT_PILLARS = [
   {
     icon: SlidersHorizontal,
     title: "No New Permissions for MDM (Planned)",
-    body: "Upcoming Managed Policy support (chrome.storage.managed) uses the existing storage permission—no intrusive host permissions and smooth store & IT security review.",
+    body: "Managed policies use the existing storage permission—no intrusive host permissions and smooth store & IT security review.",
   },
 ]
 
@@ -89,7 +89,7 @@ const ROADMAP_PHASES = [
     description:
       "Deploy across 15, 50, or 50+ browsers using a single license key and zero extra IT setup.",
     items: [
-      "1 license key activates 15 (Team), 50 (Business), or 50+ (Enterprise) devices",
+      "One license covers 15 (Team), 50 (Business), or 50+ (Enterprise) browser installations",
       "Dynamic Device Manager inside the extension showing live seat usage & release",
       "Full Pro feature set unlocked on every seat (domains, schedules, stealth, blur)",
       "Local per-device passwords & rules—zero cloud storage or telemetry",
@@ -380,32 +380,12 @@ export default function EnterpriseClient() {
             ))}
           </div>
 
-          {/* Managed Policy early access. Deliberately no example schema: the
-              format isn't built yet, and publishing key names reads as a spec. */}
-          <div className="mt-8 flex flex-col gap-5 rounded-2xl border border-border bg-background p-5 sm:p-6 lg:flex-row lg:items-center lg:justify-between">
-            <div className="max-w-2xl">
-              <span className="inline-flex items-center gap-1.5 rounded-full border border-border bg-muted px-2.5 py-0.5 text-[11px] font-medium text-muted-foreground">
-                <FileCode2 className="h-3 w-3" aria-hidden="true" />
-                Planned · Phase 2 early access
-              </span>
-              <h3 className="mt-3 text-lg font-semibold text-foreground">
-                Planned: managed policies for Google Workspace, Microsoft Intune &amp; GPO
-              </h3>
-              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                We&apos;re designing managed-policy support so IT can push license keys, mandatory locked domains and
-                settings locks through standard browser policies, using the storage permission Locksy already has.
-                Join early access to shape the format and test it before release.
-              </p>
-              <div className="mt-4 flex flex-wrap gap-2 text-xs text-muted-foreground">
-                <span className="rounded-full border border-border bg-card px-2.5 py-1">Google Admin Console</span>
-                <span className="rounded-full border border-border bg-card px-2.5 py-1">Microsoft Intune</span>
-                <span className="rounded-full border border-border bg-card px-2.5 py-1">Windows GPO / macOS Jamf</span>
-              </div>
+          <div className="mt-8 flex flex-wrap items-center justify-between gap-5 rounded-2xl border border-border p-6">
+            <div className="max-w-xl">
+              <h3 className="text-lg font-semibold">Manage your Windows computers</h3>
+              <p className="mt-2 text-muted-foreground">Team and Business include one shared policy for Chrome and Edge. Each browser installation uses one seat.</p>
             </div>
-            <a href="#inquiry" className="btn-secondary w-full flex-shrink-0 whitespace-nowrap sm:w-auto">
-              <span>Join early access</span>
-              <ArrowRight className="h-4 w-4 flex-shrink-0" aria-hidden="true" />
-            </a>
+            <Link href="/teams" className="btn-secondary">Open Teams console <ArrowRight className="size-4" /></Link>
           </div>
         </div>
       </PageSection>
